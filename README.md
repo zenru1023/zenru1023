@@ -1,6 +1,7 @@
 ## Hi there 👋
 
 A high school student.  
+Using fedora.
   
 Learning: 
 - Cloud infra
